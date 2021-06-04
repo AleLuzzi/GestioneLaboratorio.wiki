@@ -1,1 +1,1 @@
-![Gestione Laboratorio](immagine.png)
+
