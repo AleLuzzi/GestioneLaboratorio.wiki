@@ -1,1 +1,1 @@
-![Screenshot](immagine.png)
+![Gestione Laboratorio](immagine.png)
