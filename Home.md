@@ -1,1 +1,1 @@
-![Gestione Laboratorio](\users\desktop\immagine.png)
+![Screenshot](immagine.png)
